@@ -1,25 +1,4 @@
 Welcome to the Continuity-Activation-Tool wiki!
 
-## Can't open the Tool
+This wiki is still being developed. 
 
-### OS X 10.10
-In order to run this Tool you need to temporarily disable Gatekeeper. In order to do this please follow these steps:
-
-1.	Open System Preferences
-2.	Go to Security & Privacy
-3.	Enable "Allows apps downloaded from" Anywhere
-4.	Run CAT
-5.	Verify Continuity works
-6.	Revert changes made in System Preferences
-
-### OS X 10.11
-OS X 10.11 introduces System Integrity Protection (SIP) which will prevent this tool from running. In order to run this tool you will need to disable SIP by following these steps:
-
-1.  Reboot your Mac and hold Command + R in the boot screen to boot into Recovery Mode.
-2.  In the top menu, click on Utilities and start the Terminal application.
-3.  Enter the following command: `csrutil disable` and you will see a message saying SIP has been disabled.
-4.  Reboot your Mac and let it boot up normally.
-5.  Disable Gatekeeper by following the OS X 10.10 instructions above.
-6.  Run CAT
-7.  Verify Continuity works
-8.  Revert the changes made to Gatekeeper and SIP.
