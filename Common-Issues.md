@@ -27,3 +27,6 @@ OS X 10.11 introduces System Integrity Protection (SIP) which will prevent this 
 6.  Run CAT
 7.  Verify Continuity works
 8.  Revert the changes made to Gatekeeper and SIP.
+
+##Knock/Finger/MacID/KeyTouch etc not working
+Apps that also rely on Bluetooth 4/LE features such as Knock might not work after installing Continuity Activation Tool. Please uninstall CAT if you need such an application, as there is no known fix or workaround!
