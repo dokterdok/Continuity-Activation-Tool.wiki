@@ -1,7 +1,7 @@
 ## Compatibility list
 Your Mac might require a hardware upgrade to be able to work with Continuity. See the chart below to understand what your Mac supports, and use the System Diagnostic feature of the Continuity Activation Tool for a compatibility check of your Mac.
 
-###Features
+### Features
 There are several features commonly known as "Continuity". This tool can activate some or all of these features, depending on your hardware (bluetooth/wifi card) and OS (macOS Version, iOS Version).
 The features that can be activated most of the times using the steps below are the following:
 * App Handoff
